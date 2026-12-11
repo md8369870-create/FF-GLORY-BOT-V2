@@ -1,0 +1,65 @@
+{
+  "admin": {
+    "password": "3ae556ba4bb732a6ace63d61830742229fbd8bf7d45fa72666b8176aa1784a55",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796899916.154729
+  },
+  "wywgwc": {
+    "password": "5524f8b241be5baff54ea68540bfe4b3c6266d71e0aa43c85d88a1b97994cf55",
+    "is_admin": false,
+    "credits": 9999991,
+    "guilds": [
+      {
+        "guild_id": "3108106515",
+        "clan_id": "3108106515",
+        "launch_id": "3108106515_1796899938558_3889",
+        "count": 4,
+        "region": "BD",
+        "at": 1796899938.5583282
+      },
+      {
+        "guild_id": "3108223163",
+        "clan_id": "3108223163",
+        "launch_id": "3108223163_1796904553031_3191",
+        "count": 4,
+        "region": "BD",
+        "at": 1796904553.0316064
+      }
+    ],
+    "created": 1796899916.170172
+  },
+  "gdsyf": {
+    "password": "e2e0a25a4f98565c17835bbc892588e411f62e1aa7b31c16be67d000994ba6fe",
+    "is_admin": false,
+    "credits": 9999987,
+    "guilds": [
+      {
+        "guild_id": "3108223163",
+        "clan_id": "3108223163",
+        "launch_id": "3108223163_1796904689769_5145",
+        "count": 4,
+        "region": "BD",
+        "at": 1796904689.7697146
+      },
+      {
+        "guild_id": "3108223163",
+        "clan_id": "3108223163",
+        "launch_id": "3108223163_1796904719089_6623",
+        "count": 4,
+        "region": "BD",
+        "at": 1796904719.0895758
+      },
+      {
+        "guild_id": "3108223163",
+        "clan_id": "3108223163",
+        "launch_id": "3108223163_1796904833600_4575",
+        "count": 4,
+        "region": "BD",
+        "at": 1796904833.6002383
+      }
+    ],
+    "created": 1796904677.6727026
+  }
+}
