@@ -1,0 +1,22 @@
+{
+  "clan_id": "3108223163",
+  "region": "BD",
+  "group_id": "3108223163_1796965995794_2608",
+  "created_at": 1796965998.0841157,
+  "accounts": [
+    {
+      "uid": "8553268469",
+      "password": "7D2DF05C7DAC6A7EABF87C816100645E6CC91924291AD6AB70ABDAED9A2289D1",
+      "account_id": "19394364038",
+      "nickname": "sabir\u2079\u2074\u00b3\u2078\u00b2\u00b9\u2079",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjEiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTM5NDM2NDAzOCwibmlja25hbWUiOiJRZ1JYVVV2YTR0cUF1ZENrMTRhNGl2UFUrOXVHNU5nPSIsIm5vdGlfcmVnaW9uIjoiQkQiLCJsb2NrX3JlZ2lvbiI6IkJEIiwiZXh0ZXJuYWxfaWQiOiJlOWQwYWNiNTBjZTdkZGIzMDVkYTZhNGFmYWVlNDgzNCIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMzIuMjEiLCJjbGllbnRfdmVyc2lvbl9jb2RlIjoiMjAxOTEyMTIyOSIsImVtdWxhdG9yX3Njb3JlIjowLCJpc19lbXVsYXRvciI6ZmFsc2UsImNvdW50cnlfY29kZSI6IkJEIiwiZXh0ZXJuYWxfdWlkIjo4NTUzMjY4NDY5LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjU1IiwiZXhwIjoxNzk2OTk0Nzk3fQ.Or6UMYSJskrRrQCv0C7FIWmZNnsU07iqtCZkpPdc1hI",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "202.81.106.78:39699",
+      "informational_addrs": "202.81.106.98:39801",
+      "server_time": 1796965997,
+      "aes_ak": "ca9bf5437a536d7f5052212842001110",
+      "iv_i": "fba3864d7a747f7a5513210054410110"
+    }
+  ],
+  "owner_username": "whcwcec"
+}
